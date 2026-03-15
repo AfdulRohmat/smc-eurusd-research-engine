@@ -1,0 +1,42 @@
+data:
+  source: mt5
+  symbol: EURUSD
+  months_back: 6
+  bias_timeframe: H1
+  execution_timeframe: M15
+  mt5:
+    login: ''
+    password: ''
+    server: ''
+    path: ''
+session_filter:
+  enabled: true
+  timezone: Asia/Jakarta
+  start_hour: 13
+  end_hour: 20
+risk:
+  risk_per_trade_pct: 0.5
+  max_trades_per_day: 1
+  max_open_trades: 1
+swings:
+  lookback: 3
+structure:
+  min_break_pips: 1.5
+liquidity:
+  sweep_threshold_pips: 1.0
+  reference_swings: 5
+fvg:
+  min_gap_pips: 1.0
+  entry_mode: midpoint
+order_block:
+  enabled: true
+  min_displacement_pips: 4.0
+entry:
+  require_bos_confirmation: true
+  prefer_fvg_over_ob: true
+exit:
+  take_profit_rr: 1.5
+  stop_buffer_pips: 0.5
+backtest:
+  spread_pips: 0.8
+  conservative_same_candle_handling: true
